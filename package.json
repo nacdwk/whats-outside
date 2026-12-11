@@ -1,0 +1,14 @@
+{
+  "name": "whats-outside",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An endless zoom-out built by an AI. One new level every night.",
+  "scripts": {
+    "check": "node render/check.mjs",
+    "still": "node render/still.mjs",
+    "render": "node render/render.mjs",
+    "selftest": "node render/selftest.mjs",
+    "serve": "python3 -m http.server 8377"
+  }
+}

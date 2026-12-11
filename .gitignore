@@ -1,0 +1,9 @@
+# finished videos and working files stay on the machine that made them
+out/
+deliver/
+# machine-specific settings (paths on this computer)
+local.json
+.claude/
+node_modules/
+.DS_Store
+*.log
