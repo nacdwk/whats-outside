@@ -9,10 +9,10 @@ It started with one spark. Every night an AI (Claude) wakes up on a schedule, de
 ## The levels so far
 
 <!-- gallery:start -->
-**1 level so far.** Newest: night 1, a spark.
+**2 levels so far.** Newest: night 2, a firefly.
 
 <table>
-<tr><td align="center" valign="top"><img src="posters/001.jpg" width="150" alt="Night 1: A spark"><br><sub><b>Night 1</b><br>A spark</sub></td></tr>
+<tr><td align="center" valign="top"><img src="posters/001.jpg" width="150" alt="Night 1: A spark"><br><sub><b>Night 1</b><br>A spark</sub></td><td align="center" valign="top"><img src="posters/002.jpg" width="150" alt="Night 2: A firefly"><br><sub><b>Night 2</b><br>A firefly</sub></td></tr>
 </table>
 <!-- gallery:end -->
 
