@@ -2,5 +2,6 @@
 
 import spark from './001-spark.js';
 import firefly from './002-firefly.js';
+import jar from './003-jar.js';
 
-export const levels = [spark, firefly];
+export const levels = [spark, firefly, jar];
